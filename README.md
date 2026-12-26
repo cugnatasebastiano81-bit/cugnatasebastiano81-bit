@@ -18,6 +18,13 @@ Il mio approccio allo studio unisce fondamenti matematico-statistici e pratica i
 
 ---
 
+### Formazione & Certificazioni
+
+- **Python per la Data Science** — *Data Masters* · [Verifica credenziale (`14713698591394`)](https://data-masters-srl.verified.cv/en/verify/14713698591394)
+- **Machine Learning Engineer** — *Data Masters* · *In corso (conseguimento previsto: Marzo 2027)*
+
+---
+
 ### Progetto principale — [Meridiana Quant Research](https://github.com/cugnatasebastiano81-bit/meridiana-quant-research)
 
 Sto sviluppando una **piattaforma integrata di ricerca quantitativa multi-asset** strutturata su **tre pilastri**:
