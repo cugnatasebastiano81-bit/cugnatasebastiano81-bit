@@ -1,4 +1,4 @@
-# Ciao, sono Sebastiano Cugnata 👋
+
 
 **Machine Learning Engineer in formazione & Quantitative Systems Researcher**
 
